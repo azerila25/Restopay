@@ -1,0 +1,6 @@
+{
+  "name": "RestoPay Mobile",
+  "description": "Simple mobile-first restaurant ordering and payment application for Nasi Ayam and Air Mineral, integrated with Midtrans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
